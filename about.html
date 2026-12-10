@@ -32,7 +32,7 @@
 <body>
 <div class="progress" aria-hidden="true"></div>
 <div class="strip"><div class="wrap">
-  <span class="mono"><b>أرشيف مستقل</b> · 30 عملًا · 2026</span>
+  <span class="mono"><b>أرشيف مستقل</b> · 50 عملًا · 2026</span>
   <span class="mono">آخر تحقق 10.12.2026</span>
 </div></div>
 <header class="top"><div class="wrap">
@@ -58,7 +58,7 @@
   <div class="sec-head reveal" style="margin-top:56px"><span class="num">03</span><h2>ما لا نفعله</h2>
   <p>لا تحميل، لا إعادة رفع، لا ترجمة من عندنا لعمل غيرنا، ولا ملصقات من صور محمية.</p></div>
   <div class="sec-head reveal" style="margin-top:56px"><span class="num">04</span><h2>الأرقام</h2>
-  <p>30 عملًا في الدليل: 19 من صنع الـAI (6 عربيًا و13 عالميًا)، و11 فيلمًا ومسلسلًا عنه، و4 عربية مؤكدة في قائمة أول.</p></div>
+  <p>50 عملًا في الدليل: 39 من صنع الـAI (6 عربيًا و31 عالميًا)، و11 فيلمًا ومسلسلًا عنه، و4 عربية مؤكدة في قائمة أول.</p></div>
 </div></main><footer><div class="wrap cols">
   <div class="fw">
     <b>أفيش</b> — دليل عربي مستقل لأعمال الذكاء الاصطناعي على الشاشة. كل صفحة تحمل مصادرها،
@@ -73,6 +73,12 @@
 <div class="wrap fbrand"><img src="assets/logo/afeish-lockup.svg" alt="أفيش · Afeish" width="141" height="45"></div>
 </footer>
 <script src="assets/app.js" defer></script>
+<script>/* يوتيوب مش بيوفر maxres لكل فيديو: نرجع لصورة hq بدل كادر فاضي */
+(function(){function fix(im){if(im.src.indexOf('maxresdefault')>-1){im.src=im.src.replace('maxresdefault','hqdefault');}}
+document.querySelectorAll('img[src*="maxresdefault"]').forEach(function(im){
+  im.addEventListener('error',function(){fix(im);});
+  if(im.complete&&im.naturalWidth===0){fix(im);}
+});})();</script>
 <script>/* التريلر الرسمي يشتغل في مكانه، من يوتيوب-نوكوكي، بلا تحميل ولا نسخ */
 document.addEventListener('click',function(ev){
   var m=ev.target.closest('[data-yt]'); if(!m) return;
