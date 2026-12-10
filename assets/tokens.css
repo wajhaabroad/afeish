@@ -1,0 +1,57 @@
+/* Afeish · THE GATE — design tokens
+   Palette + type scale. Drop this file in and use the variables. */
+
+:root {
+  /* colour */
+  --af-bg: #14171B;        /* page background, deepest surface */
+  --af-surface: #2A2F35;    /* cards, panels, inputs */
+  --af-accent: #D9A45C;    /* one saturated colour: links, rules, focus, icon */
+  --af-text: #F1E9DA;    /* primary text on bg and surface */
+  --af-muted: #8E887D;    /* secondary text, meta, captions (5.1:1 on --af-bg) */
+  --af-white: #FFFFFF;    /* maximum contrast, sparingly */
+
+  /* derived, for borders and overlays */
+  --af-line: rgba(241, 233, 218, .14);
+  --af-line-strong: rgba(241, 233, 218, .28);
+  --af-accent-soft: rgba(217, 164, 92, .16);
+
+  /* type families */
+  --af-font-latin: 'Sora', system-ui, sans-serif;
+  --af-font-arabic: 'Kufam', 'Noto Naskh Arabic', system-ui, sans-serif;
+
+  /* type scale — step down one step on screens under 640px */
+  --af-fs-display: 56px;   /* hero, one per page */
+  --af-fs-h1: 40px;
+  --af-fs-h2: 30px;
+  --af-fs-h3: 23px;
+  --af-fs-body: 17px;
+  --af-fs-small: 15px;
+  --af-fs-micro: 13px;     /* labels, meta */
+
+  /* line-heights — Arabic needs more air than Latin */
+  --af-lh-display: 1.24;
+  --af-lh-heading: 1.38;
+  --af-lh-body: 1.85;
+
+  /* tracking — Latin caps only; Arabic never gets letter-spacing */
+  --af-track-caps: .22em;
+  --af-track-tight: -.01em;
+
+  /* layout */
+  --af-radius: 10px;
+  --af-radius-sm: 6px;
+  --af-gutter: 24px;
+  --af-measure: 68ch;
+
+  /* motion */
+  --af-ease: cubic-bezier(.22, .61, .36, 1);
+  --af-dur: 220ms;
+}
+
+/* usage
+   h1        { font-family: var(--af-font-arabic); font-size: var(--af-fs-h1); line-height: var(--af-lh-heading); }
+   .eyebrow  { font-family: var(--af-font-latin); font-size: var(--af-fs-micro); letter-spacing: var(--af-track-caps); text-transform: uppercase; color: var(--af-accent); }
+   body      { background: var(--af-bg); color: var(--af-text); line-height: var(--af-lh-body); }
+   a         { color: var(--af-accent); }
+   :focus-visible { outline: 2px solid var(--af-accent); outline-offset: 3px; }
+*/
