@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-hero="css">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إزاي بيتعمل فيلم AI من الأول للآخر — أفيش</title>
+<meta name="description" content="خط الإنتاج بقى: نص، صور مرجعية، لقطات، أصوات، مونتاج. والفارق الحقيقي بين فيلم ومنتج مصقول هو عدد المرات اللي بتعيد فيها اللقطة.">
+<link rel="canonical" href="__BASE__/articles/ai-film-pipeline.html">
+<meta name="theme-color" content="#14171B">
+
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أفيش">
+<meta property="og:title" content="إزاي بيتعمل فيلم AI من الأول للآخر — أفيش">
+<meta property="og:description" content="خط الإنتاج بقى: نص، صور مرجعية، لقطات، أصوات، مونتاج. والفارق الحقيقي بين فيلم ومنتج مصقول هو عدد المرات اللي بتعيد فيها اللقطة.">
+<meta property="og:image" content="__BASE__/assets/share-dark.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="أفيش — دليل عربي لأعمال الذكاء الاصطناعي">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="إزاي بيتعمل فيلم AI من الأول للآخر — أفيش">
+<meta name="twitter:description" content="خط الإنتاج بقى: نص، صور مرجعية، لقطات، أصوات، مونتاج. والفارق الحقيقي بين فيلم ومنتج مصقول هو عدد المرات اللي بتعيد فيها اللقطة.">
+<meta name="twitter:image" content="__BASE__/assets/share-dark.png">
+
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<div class="strip"><div class="wrap">
+  <span class="mono"><b>أرشيف مستقل</b> · 85 عملًا · 2026</span>
+  <span class="mono">آخر تحقق 10.12.2026</span>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="wordmark" href="../" aria-label="أفيش — الصفحة الرئيسية">
+    <img src="../assets/logo/afeish-inline.svg" alt="أفيش · Afeish" width="152" height="26">
+  </a>
+  <nav class="main"><a href="../">الرئيسية</a><a href="../ai/">الأعمال</a><a href="../films/">أفلام عن AI</a><a href="../genres/">التصنيفات</a><a href="../shorts/">قصير</a><a href="../dubbed/">مدبلج</a><a href="../latest/">أحدث</a><a href="../top/">الأعلى</a><a href="../articles/">مقالات</a><a href="../news/">أخبار</a><a href="../glossary/">قاموس</a><a href="../tools/">أدوات</a><a href="../sources.html">المصادر</a></nav>
+</div></header>
+<main class="band"><div class="wrap article">
+  <p class="mono">11 ديسمبر 2026 · دقيقتين قراية</p>
+  <h1>إزاي بيتعمل فيلم AI من الأول للآخر</h1>
+  <p class="lede">خط الإنتاج بقى: نص، صور مرجعية، لقطات، أصوات، مونتاج. والفارق الحقيقي بين فيلم ومنتج مصقول هو عدد المرات اللي بتعيد فيها اللقطة.</p>
+  <h2>الخط كله بيبدأ من صورة</h2><p>معظم الأعمال بتشتغل بنفس الترتيب: توليد صور مرجعية للشخصيات والأماكن، بعدين تحويلها لفيديو، بعدين صوت وموسيقى، بعدين مونتاج. مسلسل «دراغلينز» — سلسلة أطفال صنعها شخص واحد — بيقول إنه استخدم نموذج صور للثابت، ونموذج فيديو للحركة، وأداة صوت للأداء، يعني تلات أدوات بس ورا سلسلة كاملة.</p><h2>الكريدت هو الميزانية الحقيقية</h2><p>كل نموذج بيحسب تكلفته بالكريدت، والتكلفة بتتغير بالمدة والدقة. على Runway، لقطة ٥ ثواني بنموذج Gen-4.5 بتاخد ٦٠ كريدت، وKling 4.0 بدقة 1080p بياخد ١١٨ كريدت لنفس المدة. وعلى Luma، نفس اللقطة بتتكلف ١٠٠ كريدت على 720p و٤٠٠ كريدت على 1080p. الفرق بين مشروع ومشروع مش في الفكرة، في عدد اللقطات اللي اترمت.</p><h2>٤K بتغيّر الحساب</h2><p>Kling بيحسب فيديو 4K في عيلة 3.0 بـ٣٠ كريدت لكل ثانية. لو حسبت دقيقة واحدة 4K، هتلاقي نفسك بتدفع أضعاف اللي دفعته في 1080p. عشان كده أغلب الأعمال بتتنفذ على دقة أقل وبتتطلع للسينما بحلول تانية.</p><h2>التناسق أصعب من الجمال</h2><p>أصعب حاجة مش لقطة حلوة، لكن نفس الشخصية في ٢٠ لقطة. Kling بيسمي ده «مرجعية» وبيقول إن شغل الشخصيات المتكررة بيحتاج أصول مصدر نضيفة ووقت مراجعة أكبر. عمليًا: كل لقطة بتحتاج برومبت ثابت ومرجع ثابت، وإلا هتاخد شخصية تانية بنفس الاسم.</p><h2>الصوت بيتبني في خط موازي</h2><p>الأصوات والموسيقى بتتولد لوحدها غالبًا، وبتتجمع في المونتاج. لما الأصوات بتيجي من ممثلين حقيقيين وبتتموّل، النتيجة بتبان في الحوار — وده الفرق اللي بيتكلم عنه صنّاع «الرجل اللحم الميت».</p><h2>الأرقام الكبيرة بقت حقيقية</h2><p>فيلم «هيل جريند» اللي اتعرض في كان، تكلفته الكلية ٥٠٠ ألف دولار، منها ٤٠٠ ألف رايحة لحساب التوليد نفسه. يعني ٨٠٪ من الميزانية مش تصوير ولا مواقع ولا أجر فريق — ده ثمن الكومبيوت والمحاولات.</p><h2>إيه اللي بيتغير في الميزانية</h2><p>التصوير والمواقع والتأمين بيقلّوا. وفي المقابل بيزيد: حساب التوليد، ووقت المراجعة، وعدد النسخ اللي بتتعمل للقطة الواحدة. اللي بيتحكم في التكلفة بقى شخص بيعرف يكتب برومبت ويراجع بسرعة، مش عدد أيام التصوير.</p>
+  <h2>المصادر</h2>
+  <ul class="sources"><li><a href="https://www.awn.com/news/dragglins-solo-artist-created-ai-animated-kids-series-launches-youtube" target="_blank" rel="noopener">Animation World Network — دراغلينز بخط إنتاج AI</a></li><li><a href="https://runwayml.com/pricing" target="_blank" rel="noopener">Runway — صفحة الأسعار وتكلفة الكريدت</a></li><li><a href="https://kling.ai/blog/kling-video-3-0-credit-cost-guide" target="_blank" rel="noopener">Kling AI — دليل تخطيط الكريدت</a></li><li><a href="https://lumalabs.ai/pricing" target="_blank" rel="noopener">Luma — الخطط وتكلفة الدقة</a></li><li><a href="https://www.wsj.com/cio-journal/this-cannes-film-cost-500-000-to-make-400-000-was-ai-compute-cost-4a1b7d0f" target="_blank" rel="noopener">The Wall Street Journal — تكلفة هيل جريند</a></li></ul>
+  <div class="note">كل رقم في المقال من مصدر منشور. آخر تحقق: 10.12.2026.</div>
+  <p><a class="btn ghost" href="../articles/">كل المقالات</a></p>
+</div></main><footer><div class="wrap cols">
+  <div class="fw">
+    <b>أفيش</b> — دليل عربي مستقل لأعمال الذكاء الاصطناعي على الشاشة. كل صفحة تحمل مصادرها،
+    وكل مشغل هنا من قناة رسمية لصاحب العمل.
+  </div>
+  <div>
+    <a href="../about.html">كيف نتحقق</a> · <a href="../traps.html">مواقع تنتحل</a> ·
+    <a href="../sources.html">كل المصادر</a> · <a href="../unverified/">قيد التحقق</a>
+    <p class="mono" style="margin-top:14px">NO DOWNLOADS · NO RE-UPLOADS · OFFICIAL SOURCES ONLY</p>
+  </div>
+</div>
+<div class="wrap fbrand"><img src="../assets/logo/afeish-lockup.svg" alt="أفيش · Afeish" width="141" height="45"></div>
+</footer>
+<script src="../assets/app.js" defer></script>
+<script>/* يوتيوب مش بيوفر maxres لكل فيديو: نرجع لصورة hq بدل كادر فاضي */
+(function(){function fix(im){if(im.src.indexOf('maxresdefault')>-1){im.src=im.src.replace('maxresdefault','hqdefault');}}
+document.querySelectorAll('img[src*="maxresdefault"]').forEach(function(im){
+  im.addEventListener('error',function(){fix(im);});
+  if(im.complete&&im.naturalWidth===0){fix(im);}
+});})();</script>
+<script>/* التريلر الرسمي يشتغل في مكانه، من يوتيوب-نوكوكي، بلا تحميل ولا نسخ */
+document.addEventListener('click',function(ev){
+  var m=ev.target.closest('[data-yt]'); if(!m) return;
+  ev.preventDefault();
+  var id=m.getAttribute('data-yt');
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1';
+  f.title='التريلر الرسمي'; f.loading='lazy'; f.referrerPolicy='strict-origin-when-cross-origin';
+  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+  f.setAttribute('allowfullscreen','');
+  m.innerHTML=''; m.appendChild(f); m.classList.add('playing');
+});
+document.addEventListener('keydown',function(ev){
+  if(ev.key!=='Enter'&&ev.key!==' ') return;
+  var m=ev.target.closest&&ev.target.closest('[data-yt]'); if(!m) return;
+  ev.preventDefault(); m.click();
+});</script>
+</body>
+</html>

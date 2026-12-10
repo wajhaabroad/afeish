@@ -365,10 +365,12 @@ footer .fbrand img{display:block;height:45px;width:auto;opacity:.9}
 .poster[data-yt]{background:#0B0B0C}
 .poster[data-yt] .still-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
   filter:blur(30px) brightness(.40) saturate(.85);transform:scale(1.18);z-index:0}
-.poster[data-yt] .still{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;
-  object-position:center;z-index:1;filter:drop-shadow(0 16px 34px rgba(0,0,0,.6));
-  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 7%,#000 93%,transparent 100%);
-  mask-image:linear-gradient(to bottom,transparent 0,#000 7%,#000 93%,transparent 100%)}
+.poster[data-yt] .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:center;z-index:1;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 5%,#000 95%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0,#000 5%,#000 95%,transparent 100%)}
+.poster.crop .still{transform:scale(1.36)}
+.poster.crop .still-bg{transform:scale(1.7)}
 .poster[data-yt] .play{z-index:3}
 /* الأسطح الغامقة: بدل الشرائح الفاتحة القديمة */
 .programme{background:var(--af-surface);color:var(--af-text)}
@@ -500,6 +502,22 @@ h1,h2,h3,.hero h1,.page-h h1,.title-hero h1,.band h1{word-spacing:.12em}
 .card h3,.card .meta{text-align:start}
 .card h3 .t-en{text-align:end}
 .poster.cover{border:0!important}
+.poster.ph{display:flex;align-items:center;justify-content:center;text-align:center;
+  background:radial-gradient(120% 90% at 50% 15%,#23282E 0%,#171B20 60%,#101317 100%)}
+.poster.ph{background:
+   radial-gradient(130% 100% at 50% 0%,rgba(217,164,92,.20) 0%,rgba(217,164,92,0) 55%),
+   linear-gradient(180deg,#22262B 0%,#171B1F 55%,#0E1114 100%)}
+.poster.ph::before{content:"";position:absolute;inset:9px;border:1px solid rgba(217,164,92,.28);
+  border-radius:10px;pointer-events:none}
+.poster.ph .ph-in{display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:10px;padding:0 16px;text-align:center}
+.poster.ph .ph-in b{font-family:var(--kufam);font-size:1.16rem;line-height:1.5;word-spacing:.10em;
+  color:var(--bone);font-weight:700}
+.poster.ph .ph-in i{font-style:normal;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--amber);opacity:.85;line-height:1.5}
+.poster.ph .ph-in em{font-style:normal;font-size:.62rem;color:var(--muted);line-height:1.6}
+.poster.ph .ph-note{position:absolute;inset:auto 0 14px;font-size:.58rem;letter-spacing:.02em;
+  color:var(--muted);text-align:center}
 
 /* ---- التوسعة ---- */
 nav.main a{font-size:.9rem}
@@ -527,6 +545,12 @@ nav.main a{font-size:.9rem}
 .term .en,.tool .en{font-size:.8rem;opacity:.6;font-weight:400}
 .term p,.tool p{line-height:1.8;margin:0 0 10px;color:var(--bone-2);font-size:.94rem}
 .tool .tag{display:inline-block;margin-bottom:10px}
+.uvlist{display:grid;gap:18px;margin-top:26px}
+.uv{border:1px solid rgba(241,233,218,.10);border-radius:14px;padding:20px 22px;background:var(--surface)}
+.uv h3{margin:0 0 6px;font-size:1.05rem}
+.uv .mono{color:var(--muted);font-size:.72rem;margin:0 0 10px}
+.uv p{line-height:1.8;margin:6px 0}
+.uv .sources{margin-top:10px}
 .faq details{border-top:1px solid rgba(241,233,218,.12);padding:12px 0}
 .faq summary{cursor:pointer;font-weight:600}
 .faq p{margin:8px 0 0;color:var(--bone-2);line-height:1.8}
