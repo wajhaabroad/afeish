@@ -372,6 +372,28 @@ footer .fbrand img{display:block;height:45px;width:auto;opacity:.9}
 .poster.crop .still{transform:scale(1.36)}
 .poster.crop .still-bg{transform:scale(1.7)}
 .poster[data-yt] .play{z-index:3}
+/* المسلسلات القصيرة المدبلجة: إطار رأسي 9:16 مختلف عن كروت الأفلام */
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:18px}
+.dcard{display:block}
+.dposter{position:relative;aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;
+  background:linear-gradient(165deg,#252A30 0%,#1B1F24 55%,#14171B 100%);
+  border:1px solid rgba(217,164,92,.32);box-shadow:inset 0 0 0 1px rgba(241,233,218,.05);
+  display:flex;flex-direction:column;justify-content:flex-end;padding:14px 13px;text-decoration:none}
+.dposter:hover{border-color:rgba(217,164,92,.62)}
+.dposter .db{position:absolute;top:10px;inset-inline-start:10px;font-size:.62rem;letter-spacing:.02em;
+  background:rgba(217,164,92,.16);color:var(--amber);border:1px solid rgba(217,164,92,.42);
+  border-radius:999px;padding:3px 8px}
+.dposter .dt{font-family:var(--font-ar);font-size:1.02rem;line-height:1.5;color:var(--af-text);
+  word-spacing:.1em;margin-bottom:6px}
+.dposter .de{font-size:.68rem;color:var(--bone-3);direction:ltr;text-align:start;margin-bottom:8px;
+  display:block;line-height:1.35}
+.dposter .dm{font-size:.7rem;color:var(--bone-3);border-top:1px solid rgba(241,233,218,.12);padding-top:7px}
+.dposter .dmark{position:absolute;top:32px;inset-inline-start:13px;font-family:var(--font-lat);
+  font-size:.78rem;font-weight:700;letter-spacing:.06em;color:rgba(241,233,218,.15)}
+.dposter .dgen{font-size:.68rem;color:rgba(217,164,92,.85);margin:0 0 8px}
+.dfacts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.dfacts span{font-size:.78rem;color:var(--af-text);background:rgba(241,233,218,.06);
+  border:1px solid rgba(241,233,218,.12);border-radius:999px;padding:5px 11px}
 /* الأسطح الغامقة: بدل الشرائح الفاتحة القديمة */
 .programme{background:var(--af-surface);color:var(--af-text)}
 .prog-body > p:first-of-type,.prog-body p,.prog-body h2{color:var(--af-text)}
