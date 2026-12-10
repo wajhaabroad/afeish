@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ابحث في الدليل — أفيش</title>
-<meta name="description" content="بحث بالاسم العربي أو الإنجليزي في 118 عملًا: أعمال الـAI العربية والعالمية، أفلام عن AI، والمسلسلات المدبلجة.">
+<meta name="description" content="بحث بالاسم العربي أو الإنجليزي في فهرس أفيش: 118 مدخلًا (88 عملًا + 30 مسلسلًا مدبلجًا).">
 <link rel="canonical" href="https://wajhaabroad.github.io/afeish/search/">
 <meta name="theme-color" content="#14171B">
 
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="أفيش">
 <meta property="og:title" content="ابحث في الدليل — أفيش">
-<meta property="og:description" content="بحث بالاسم العربي أو الإنجليزي في 118 عملًا: أعمال الـAI العربية والعالمية، أفلام عن AI، والمسلسلات المدبلجة.">
+<meta property="og:description" content="بحث بالاسم العربي أو الإنجليزي في فهرس أفيش: 118 مدخلًا (88 عملًا + 30 مسلسلًا مدبلجًا).">
 <meta property="og:image" content="https://wajhaabroad.github.io/afeish/assets/share-dark.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <meta property="og:locale" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ابحث في الدليل — أفيش">
-<meta name="twitter:description" content="بحث بالاسم العربي أو الإنجليزي في 118 عملًا: أعمال الـAI العربية والعالمية، أفلام عن AI، والمسلسلات المدبلجة.">
+<meta name="twitter:description" content="بحث بالاسم العربي أو الإنجليزي في فهرس أفيش: 118 مدخلًا (88 عملًا + 30 مسلسلًا مدبلجًا).">
 <meta name="twitter:image" content="https://wajhaabroad.github.io/afeish/assets/share-dark.png">
 
 </head>
@@ -42,7 +42,7 @@
   <nav class="main"><a href="../">الرئيسية</a><a href="../ai/">الأعمال</a><a href="../films/">أفلام عن AI</a><a href="../genres/">التصنيفات</a><a href="../shorts/">قصير</a><a href="../dubbed/">مدبلج</a><a href="../latest/">أحدث</a><a href="../top/">الأعلى</a><a href="../articles/">مقالات</a><a href="../news/">أخبار</a><a href="../glossary/">قاموس</a><a href="../tools/">أدوات</a><a href="../search/" aria-current="page">بحث</a><a href="../sources/">المصادر</a></nav>
 </div></header>
 <main class="band paper"><div class="wrap">
-  <header class="page-h"><span class="num">01</span><h1>ابحث في الدليل</h1><p class="lede">118 عملًا بالعربي والإنجليزي: اكتب اسم العمل أو جزء منه.</p></header>
+  <header class="page-h"><span class="num">01</span><h1>ابحث في الدليل</h1><p class="lede">118 مدخلًا في الفهرس: 88 عملًا + 30 مسلسلًا مدبلجًا. اكتب اسم العمل أو جزء منه.</p></header>
   <div class="sbox"><input id="q" type="search" autocomplete="off" placeholder="اسم العمل… مثال: سلطة، شارد، Lily" aria-label="ابحث بالاسم">
   <span class="scount" id="c"></span></div>
   <div id="res" class="sres"></div>
@@ -65,7 +65,7 @@
     function render() {
       var v = norm(q.value);
       var hit = v ? D.filter(function(d) { return d.n.indexOf(v) !== -1; }) : D.slice(0, 24);
-      c.textContent = v ? (hit.length + ' نتيجة') : (D.length + ' عملًا في الدليل');
+      c.textContent = v ? (hit.length + ' نتيجة') : 'اكتب اسمًا للبحث';
       empty.hidden = !(v && !hit.length);
       res.innerHTML = hit.map(function(d) {
         return '<a class="srow" href="' + d.u + '"><b>' + esc(d.t) + '</b>' +
