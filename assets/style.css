@@ -561,6 +561,10 @@ h1,h2,h3,.hero h1,.page-h h1,.title-hero h1,.band h1{word-spacing:.12em}
 .poster.ph .ph-why{font-style:normal;font-size:.58rem;color:var(--muted);line-height:1.5;opacity:.9}
 
 /* ---- التوسعة ---- */
+/* النافبار: صف واحد مايتكسرش — بيتزحلق لو المساحة ضاقت */
+nav.main{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;min-width:0;gap:clamp(10px,1.5vw,22px)}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{white-space:nowrap}
 nav.main a{font-size:.9rem}
 .chip.link{text-decoration:none;border:1px solid rgba(241,233,218,.22)}
 .chip.link:hover{border-color:var(--amber);color:var(--amber)}
