@@ -541,24 +541,37 @@ h1,h2,h3,.hero h1,.page-h h1,.title-hero h1,.band h1{word-spacing:.12em}
 .card h3,.card .meta{text-align:start}
 .card h3 .t-en{text-align:end}
 .poster.cover{border:0!important}
-.poster.ph{display:flex;align-items:center;justify-content:center;text-align:center;
-  background:radial-gradient(120% 90% at 50% 15%,#23282E 0%,#171B20 60%,#101317 100%)}
-.poster.ph{background:
-   repeating-linear-gradient(135deg,rgba(241,233,218,.028) 0 14px,rgba(241,233,218,0) 14px 28px),
-   radial-gradient(130% 100% at 50% 0%,rgba(217,164,92,.18) 0%,rgba(217,164,92,0) 58%),
-   linear-gradient(180deg,#23282E 0%,#181C21 55%,#0F1216 100%)}
-.poster.ph::before{content:"";position:absolute;inset:9px;border:1px dashed rgba(217,164,92,.45);
-  border-radius:10px;pointer-events:none}
-.poster.ph .ph-in{display:flex;flex-direction:column;align-items:center;justify-content:center;
-  gap:10px;padding:0 16px;text-align:center}
-.poster.ph .ph-in b{font-family:var(--kufam);font-size:1.16rem;line-height:1.5;word-spacing:.10em;
-  color:var(--bone);font-weight:700}
-.poster.ph .ph-in i{font-style:normal;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;
-  color:var(--amber);opacity:.85;line-height:1.5}
-.poster.ph .ph-in em{font-style:normal;font-size:.62rem;color:var(--muted);line-height:1.6}
-.poster.ph .ph-note{position:absolute;inset:auto 0 12px;font-size:.6rem;letter-spacing:.02em;
-  color:rgba(217,164,92,.95);text-align:center}
-.poster.ph .ph-why{font-style:normal;font-size:.58rem;color:var(--muted);line-height:1.5;opacity:.9}
+/* كارت مصمم للأعمال اللي لسه من غير كوفر — بلون وشكل لكل نوع، مش فراغ رمادي */
+.poster.ph{display:flex;align-items:center;justify-content:center;text-align:center;isolation:isolate;
+  background:linear-gradient(180deg,#23282E 0%,#181C21 55%,#0F1216 100%)}
+.poster.ph::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    repeating-linear-gradient(135deg,rgba(241,233,218,.030) 0 13px,rgba(241,233,218,0) 13px 26px),
+    radial-gradient(120% 85% at 50% -10%,var(--tint,rgba(217,164,92,.18)) 0%,rgba(0,0,0,0) 62%),
+    linear-gradient(180deg,var(--top,#23282E) 0%,var(--bot,#0E1115) 100%)}
+.poster.ph::after{content:"";position:absolute;inset:10px;z-index:0;pointer-events:none;
+  border:1px solid rgba(241,233,218,.09);border-radius:9px}
+.poster.ph.g-drama{--tint:rgba(217,164,92,.20);--top:#1B2027;--bot:#0E1115}
+.poster.ph.g-horror{--tint:rgba(176,58,58,.26);--top:#1E1317;--bot:#0B0709}
+.poster.ph.g-comedy{--tint:rgba(230,168,64,.28);--top:#221B11;--bot:#100C07}
+.poster.ph.g-fantasy{--tint:rgba(146,116,226,.24);--top:#191526;--bot:#0B0913}
+.poster.ph.g-action{--tint:rgba(224,108,58,.24);--top:#211611;--bot:#0D0806}
+.poster.ph.g-anim{--tint:rgba(74,196,168,.22);--top:#12211D;--bot:#091310}
+.poster.ph.g-scifi{--tint:rgba(78,150,232,.24);--top:#101B26;--bot:#080D13}
+.poster.ph.g-deen{--tint:rgba(154,196,124,.20);--top:#111D17;--bot:#080F0B}
+.poster.ph.g-tarikh{--tint:rgba(206,166,92,.24);--top:#1E1A11;--bot:#0C0A06}
+.poster.ph .ph-in{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:9px;padding:0 18px;text-align:center;max-width:100%}
+.poster.ph .ph-genre{font-size:.6rem;letter-spacing:.14em;color:rgba(217,164,92,.92);
+  border:1px solid rgba(217,164,92,.32);border-radius:100px;padding:3px 10px;line-height:1.6}
+.poster.ph .ph-in b{font-family:var(--kufam);line-height:1.5;word-spacing:.12em;color:var(--bone);
+  font-weight:700;text-wrap:balance;max-width:100%}
+.poster.ph .ph-in i{font-style:normal;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(241,233,218,.42);line-height:1.5}
+.poster.ph .ph-rule{display:block;width:26px;height:2px;background:rgba(217,164,92,.75);border-radius:2px}
+.poster.ph .ph-in em{font-style:normal;font-size:.6rem;color:rgba(241,233,218,.5);line-height:1.7}
+.poster.ph .ph-mark{position:absolute;z-index:1;inset:auto 0 14px;text-align:center;font-size:.55rem;
+  letter-spacing:.34em;color:rgba(241,233,218,.28)}
 
 /* ---- التوسعة ---- */
 /* درجة إثبات الاستخدام: مؤكد ولا متوسط */
