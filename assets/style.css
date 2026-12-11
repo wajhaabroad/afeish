@@ -561,6 +561,11 @@ h1,h2,h3,.hero h1,.page-h h1,.title-hero h1,.band h1{word-spacing:.12em}
 .poster.ph .ph-why{font-style:normal;font-size:.58rem;color:var(--muted);line-height:1.5;opacity:.9}
 
 /* ---- التوسعة ---- */
+/* درجة إثبات الاستخدام: مؤكد ولا متوسط */
+.poster .badge.conf-mid{inset-inline-start:auto;inset-inline-end:9px;background:rgba(9,9,10,.82);color:var(--bone-3);
+  border:1px solid rgba(241,233,218,.22);font-weight:500;font-size:.58rem}
+.chip.conf{border-color:rgba(241,233,218,.3);color:var(--bone-2);font-size:.7rem}
+.chip.conf.mid{border-style:dashed;color:var(--bone-3)}
 /* النافبار: صف واحد مايتكسرش — بيتزحلق لو المساحة ضاقت */
 nav.main{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;min-width:0;gap:clamp(10px,1.5vw,22px)}
 nav.main::-webkit-scrollbar{display:none}
